@@ -1,0 +1,158 @@
+
+.problem-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.problem-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.problem-header h3 {
+  color: #f8fafc;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.problem-header p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.problem-count {
+  background: #164e63;
+  color: #7dd3fc;
+  padding: 9px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.problem-controls {
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  gap: 12px;
+}
+
+.problem-search,
+.difficulty-filter {
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  background: #1e293b;
+  color: #f8fafc;
+  border: 1px solid #475569;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  margin: 0;
+}
+
+.problem-search:focus,
+.difficulty-filter:focus {
+  border-color: #38bdf8;
+}
+
+.problem-items {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.problem-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  min-height: 110px;
+  padding: 18px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.problem-card:hover {
+  transform: translateY(-3px);
+  border-color: #38bdf8;
+  background: #243449;
+}
+
+.problem-card.selected {
+  border: 2px solid #38bdf8;
+  background: #172d46;
+}
+
+.problem-info {
+  min-width: 0;
+}
+
+.problem-number {
+  display: block;
+  color: #94a3b8;
+  font-size: 12px;
+  margin-bottom: 7px;
+}
+
+.problem-info strong {
+  display: block;
+  color: #f8fafc;
+  font-size: 16px;
+  margin-bottom: 7px;
+}
+
+.problem-info p {
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.difficulty {
+  flex-shrink: 0;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.difficulty.easy {
+  color: #4ade80;
+  background: rgba(34, 197, 94, 0.15);
+}
+
+.difficulty.medium {
+  color: #facc15;
+  background: rgba(234, 179, 8, 0.15);
+}
+
+.difficulty.hard {
+  color: #f87171;
+  background: rgba(239, 68, 68, 0.15);
+}
+
+.no-problems {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 35px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  color: #f8fafc;
+}
+
+@media (max-width: 768px) {
+  .problem-items {
+    grid-template-columns: 1fr;
+  }
+
+  .problem-controls {
+    grid-template-columns: 1fr;
+  }
+}
